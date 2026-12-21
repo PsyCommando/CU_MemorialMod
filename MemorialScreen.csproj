@@ -53,10 +53,10 @@
 		<HintPath>$(GameAssembliesDir)/Unity.RenderPipelines.Core.Runtime.dll</HintPath>
 	</Reference>
 
-	<Reference Include ="Unity.RenderPipelines.Universal.Runtime">
+	<Reference Include="Unity.RenderPipelines.Universal.Runtime">
 		<HintPath>$(GameAssembliesDir)/Unity.RenderPipelines.Universal.Runtime.dll</HintPath>
 	</Reference>
-	<Reference Include ="UnityEngine.IMGUIModule">
+	<Reference Include="UnityEngine.IMGUIModule">
 		<HintPath>$(GameAssembliesDir)/UnityEngine.IMGUIModule.dll</HintPath>
 	</Reference>
   </ItemGroup>
