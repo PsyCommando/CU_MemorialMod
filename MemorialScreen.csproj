@@ -101,6 +101,9 @@
 
   <RequiredFoldersToCopy>  
   </RequiredFoldersToCopy>
+
+
+  <RunPostBuildEvent>Always</RunPostBuildEvent>
   </PropertyGroup>
 
   <Target Name="CopyOutputDllsToPluginsFolder" AfterTargets="AfterBuild" Condition="'$(RequiredFilesToCopy)'!=''">
