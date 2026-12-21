@@ -1,0 +1,1471 @@
+{
+  "version": 2,
+  "name": "MemorialMenu",
+  "target": "overlay",
+  "width": 1920,
+  "height": 1080,
+  "sortingOrder": 100,
+  "closeOnEscape": true,
+  "hand": "Grasp",
+  "handIdle": "",
+  "handClick": "",
+  "backdrop": "game",
+  "elements": [
+    {
+      "id": "MemorialMainPanel",
+      "type": "panel",
+      "name": "MemorialMainPanel",
+      "anchorMin": [ 0, 0 ],
+      "anchorMax": [ 1, 1 ],
+      "size": [ 0, 0 ],
+      "raycast": true,
+      "sprite": "whitesquare",
+      "color": "#000000C8",
+      "layout": {
+        "type": "horizontal",
+        "padding": [ 5, 5, 5, 5 ],
+        "spacing": 0,
+        "cellSize": [ 100, 100 ],
+        "gridSpacing": [ 0, 0 ],
+        "columns": 0,
+        "childAlign": "Left",
+        "controlWidth": false,
+        "controlHeight": true,
+        "expandWidth": true,
+        "expandHeight": true
+      },
+      "fitHeight": "preferred",
+      "expose": true,
+      "children": [
+        {
+          "id": "group8",
+          "type": "group",
+          "anchorMin": [ 0, 1 ],
+          "anchorMax": [ 0, 1 ],
+          "pivot": [ 0, 1 ],
+          "size": [ 800, 1070 ],
+          "raycast": false,
+          "layout": {
+            "type": "vertical",
+            "padding": [ 0, 0, 0, 0 ],
+            "spacing": 0,
+            "cellSize": [ 100, 100 ],
+            "gridSpacing": [ 0, 0 ],
+            "columns": 0,
+            "childAlign": "TopLeft",
+            "controlWidth": true,
+            "controlHeight": false,
+            "expandWidth": true,
+            "expandHeight": true
+          },
+          "fitWidth": "none",
+          "fitHeight": "none",
+          "layoutElement": {
+            "ignore": false,
+            "preferredWidth": -1,
+            "preferredHeight": -1,
+            "flexibleWidth": -1,
+            "flexibleHeight": -1
+          },
+          "children": [
+            {
+              "id": "listMemorialChars",
+              "type": "scroll",
+              "name": "ListMemorialChars",
+              "anchorMin": [ 0, 1 ],
+              "anchorMax": [ 0, 1 ],
+              "pivot": [ 0.5, 1 ],
+              "size": [ 700, 900 ],
+              "sprite": "uiBlockNano",
+              "color": "#3C3C3CFF",
+              "viewportPadding": [ 0, 20, 0, 0 ],
+              "layout": {
+                "type": "vertical",
+                "padding": [ 10, 10, 10, 10 ],
+                "spacing": 4,
+                "cellSize": [ 100, 100 ],
+                "gridSpacing": [ 0, 0 ],
+                "columns": 0,
+                "childAlign": "TopLeft",
+                "controlWidth": true,
+                "controlHeight": false,
+                "expandWidth": true,
+                "expandHeight": false
+              },
+              "fitHeight": "preferred",
+              "layoutElement": {
+                "ignore": false,
+                "preferredWidth": 700,
+                "preferredHeight": 900,
+                "flexibleWidth": -1,
+                "flexibleHeight": -1
+              },
+              "expose": true,
+              "children": [
+                {
+                  "id": "rowCharListEntry",
+                  "type": "panel",
+                  "name": "rowCharListEntry",
+                  "anchorMin": [ 0, 1 ],
+                  "anchorMax": [ 0, 1 ],
+                  "pivot": [ 0, 1 ],
+                  "size": [ 500, 100 ],
+                  "sprite": "uiBlock",
+                  "color": "#3C3C3CFF",
+                  "layout": {
+                    "type": "horizontal",
+                    "padding": [ 10, 10, 10, 10 ],
+                    "spacing": 5,
+                    "cellSize": [ 100, 100 ],
+                    "gridSpacing": [ 0, 0 ],
+                    "columns": 0,
+                    "childAlign": "TopLeft",
+                    "controlWidth": true,
+                    "controlHeight": true,
+                    "expandWidth": true,
+                    "expandHeight": true
+                  },
+                  "fitWidth": "none",
+                  "fitHeight": "preferred",
+                  "layoutElement": {
+                    "ignore": false,
+                    "preferredWidth": -1,
+                    "preferredHeight": 100,
+                    "flexibleWidth": -1,
+                    "flexibleHeight": -1
+                  },
+                  "template": true,
+                  "previewCount": 16,
+                  "expose": true,
+                  "children": [
+                    {
+                      "id": "imgCharListEntry",
+                      "type": "image",
+                      "name": "imgCharListEntry",
+                      "anchorMin": [ 0, 1 ],
+                      "anchorMax": [ 0, 1 ],
+                      "pivot": [ 0, 1 ],
+                      "size": [ 96, 96 ],
+                      "sprite": "whitesquare",
+                      "imageType": "simple",
+                      "preserveAspect": true,
+                      "layoutElement": {
+                        "ignore": false,
+                        "preferredWidth": 96,
+                        "preferredHeight": 96,
+                        "flexibleWidth": -1,
+                        "flexibleHeight": -1
+                      },
+                      "expose": true
+                    },
+                    {
+                      "id": "txtCharLiestEntry",
+                      "type": "text",
+                      "name": "textCharListEntry",
+                      "anchorMin": [ 0, 1 ],
+                      "anchorMax": [ 0, 1 ],
+                      "pivot": [ 0, 1 ],
+                      "size": [ 500, 50 ],
+                      "raycast": false,
+                      "text": "SAW-01-#06969",
+                      "fontSize": 20,
+                      "align": "Left",
+                      "maxFontSize": 20,
+                      "wrap": false,
+                      "overflow": "truncate",
+                      "textPadding": [ 10, 10, 5, 5 ],
+                      "layoutElement": {
+                        "ignore": false,
+                        "preferredWidth": -1,
+                        "preferredHeight": 50,
+                        "flexibleWidth": -1,
+                        "flexibleHeight": -1
+                      },
+                      "expose": true
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "grpButtons",
+              "type": "group",
+              "name": "GroupButtons",
+              "anchorMin": [ 0, 0 ],
+              "anchorMax": [ 1, 0 ],
+              "pivot": [ 0.5, 0 ],
+              "size": [ 100, 80 ],
+              "raycast": false,
+              "layout": {
+                "type": "horizontal",
+                "padding": [ 10, 10, 5, 5 ],
+                "spacing": 0,
+                "cellSize": [ 100, 100 ],
+                "gridSpacing": [ 0, 0 ],
+                "columns": 0,
+                "childAlign": "Left",
+                "controlWidth": true,
+                "controlHeight": true,
+                "expandWidth": true,
+                "expandHeight": true
+              },
+              "fitHeight": "preferred",
+              "layoutElement": {
+                "ignore": false,
+                "preferredWidth": -1,
+                "preferredHeight": -1,
+                "flexibleWidth": -1,
+                "flexibleHeight": -1
+              },
+              "expose": true,
+              "children": [
+                {
+                  "id": "buttonCloseMemorial",
+                  "type": "button",
+                  "name": "ButtonCloseMemorial",
+                  "anchorMin": [ 0, 0.5 ],
+                  "anchorMax": [ 0, 0.5 ],
+                  "pivot": [ 0, 0.5 ],
+                  "size": [ 100, 64 ],
+                  "sprite": "uiBlockNano",
+                  "text": "Close",
+                  "autoSize": true,
+                  "overflow": "truncate",
+                  "onClick": "OnButtonCloseClicked",
+                  "action": "close",
+                  "layoutElement": {
+                    "ignore": false,
+                    "preferredWidth": 100,
+                    "preferredHeight": 64,
+                    "flexibleWidth": -1,
+                    "flexibleHeight": -1
+                  },
+                  "expose": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "panelCharInfo",
+          "type": "panel",
+          "name": "PanelCharInfo",
+          "anchorMin": [ 0, 1 ],
+          "anchorMax": [ 0, 1 ],
+          "pivot": [ 0, 1 ],
+          "size": [ 900, 800 ],
+          "raycast": true,
+          "sprite": "uiBlockNano",
+          "color": "#3C3C3CFF",
+          "layout": {
+            "type": "vertical",
+            "padding": [ 5, 5, 5, 5 ],
+            "spacing": 0,
+            "cellSize": [ 100, 100 ],
+            "gridSpacing": [ 0, 0 ],
+            "columns": 0,
+            "childAlign": "TopLeft",
+            "controlWidth": true,
+            "controlHeight": true,
+            "expandWidth": true,
+            "expandHeight": true
+          },
+          "layoutElement": {
+            "ignore": false,
+            "preferredWidth": 900,
+            "preferredHeight": 800,
+            "flexibleWidth": -1,
+            "flexibleHeight": -1
+          },
+          "expose": true,
+          "children": [
+            {
+              "id": "groupTitle",
+              "type": "group",
+              "anchorMin": [ 0, 1 ],
+              "anchorMax": [ 1, 1 ],
+              "pivot": [ 0, 1 ],
+              "size": [ 900, 60 ],
+              "raycast": true,
+              "layout": {
+                "type": "horizontal",
+                "padding": [ 10, 10, 5, 5 ],
+                "spacing": 0,
+                "cellSize": [ 100, 100 ],
+                "gridSpacing": [ 0, 0 ],
+                "columns": 0,
+                "childAlign": "TopLeft",
+                "controlWidth": false,
+                "controlHeight": false,
+                "expandWidth": true,
+                "expandHeight": true
+              },
+              "fitWidth": "preferred",
+              "fitHeight": "preferred",
+              "layoutElement": {
+                "ignore": false,
+                "preferredWidth": -1,
+                "preferredHeight": -1,
+                "flexibleWidth": -1,
+                "flexibleHeight": -1
+              },
+              "children": [
+                {
+                  "id": "textCharName",
+                  "type": "text",
+                  "name": "TextCharName",
+                  "anchorMin": [ 0, 1 ],
+                  "anchorMax": [ 0, 1 ],
+                  "pivot": [ 0, 1 ],
+                  "size": [ 600, 50 ],
+                  "raycast": false,
+                  "text": "SAW-01 - #06969",
+                  "fontSize": 25,
+                  "align": "TopLeft",
+                  "maxFontSize": 25,
+                  "wrap": false,
+                  "overflow": "overflow",
+                  "textPadding": [ 10, 0, 0, 0 ],
+                  "layoutElement": {
+                    "ignore": false,
+                    "preferredWidth": -1,
+                    "preferredHeight": 50,
+                    "flexibleWidth": -1,
+                    "flexibleHeight": -1
+                  },
+                  "expose": true
+                }
+              ]
+            },
+            {
+              "id": "scrollCharInfo",
+              "type": "scroll",
+              "name": "ScrollViewCharInfo",
+              "anchorMin": [ 0, 1 ],
+              "anchorMax": [ 1, 1 ],
+              "pivot": [ 0.5, 1 ],
+              "size": [ 800, 900 ],
+              "sprite": "uiBlockNano",
+              "color": "#3C3C3CFF",
+              "viewportPadding": [ 0, 20, 0, 0 ],
+              "layout": {
+                "type": "vertical",
+                "padding": [ 0, 0, 0, 0 ],
+                "spacing": 10,
+                "cellSize": [ 100, 100 ],
+                "gridSpacing": [ 0, 0 ],
+                "columns": 0,
+                "childAlign": "TopLeft",
+                "controlWidth": true,
+                "controlHeight": false,
+                "expandWidth": true,
+                "expandHeight": true
+              },
+              "fitHeight": "preferred",
+              "layoutElement": {
+                "ignore": false,
+                "preferredWidth": 800,
+                "preferredHeight": 900,
+                "flexibleWidth": -1,
+                "flexibleHeight": -1
+              },
+              "expose": true,
+              "children": [
+                {
+                  "id": "grpLastPicture",
+                  "type": "group",
+                  "name": "GrpLastPicture",
+                  "size": [ 512, 596 ],
+                  "raycast": false,
+                  "layout": {
+                    "type": "vertical",
+                    "padding": [ 0, 0, 0, 0 ],
+                    "spacing": 0,
+                    "cellSize": [ 100, 100 ],
+                    "gridSpacing": [ 0, 0 ],
+                    "columns": 0,
+                    "childAlign": "Center",
+                    "controlWidth": true,
+                    "controlHeight": false,
+                    "expandWidth": true,
+                    "expandHeight": true
+                  },
+                  "fitHeight": "preferred",
+                  "layoutElement": {
+                    "ignore": false,
+                    "preferredWidth": -1,
+                    "preferredHeight": -1,
+                    "flexibleWidth": -1,
+                    "flexibleHeight": -1
+                  },
+                  "children": [
+                    {
+                      "id": "text9",
+                      "type": "text",
+                      "size": [ 512, 50 ],
+                      "raycast": false,
+                      "text": "LAST VISUAL:",
+                      "layoutElement": {
+                        "ignore": false,
+                        "preferredWidth": -1,
+                        "preferredHeight": 50,
+                        "flexibleWidth": -1,
+                        "flexibleHeight": -1
+                      }
+                    },
+                    {
+                      "id": "imgCharLastVisual",
+                      "type": "image",
+                      "name": "ImgCharLastVisual",
+                      "size": [ 512, 512 ],
+                      "sprite": "whitesquare",
+                      "imageType": "simple",
+                      "preserveAspect": true,
+                      "layoutElement": {
+                        "ignore": false,
+                        "preferredWidth": 512,
+                        "preferredHeight": 512,
+                        "flexibleWidth": -1,
+                        "flexibleHeight": -1
+                      },
+                      "expose": true
+                    }
+                  ]
+                },
+                {
+                  "id": "groupNickname",
+                  "type": "group",
+                  "name": "GroupNickname",
+                  "size": [ 600, 64 ],
+                  "raycast": false,
+                  "layout": {
+                    "type": "horizontal",
+                    "padding": [ 10, 10, 5, 5 ],
+                    "spacing": 0,
+                    "cellSize": [ 100, 100 ],
+                    "gridSpacing": [ 0, 0 ],
+                    "columns": 0,
+                    "childAlign": "Left",
+                    "controlWidth": false,
+                    "controlHeight": false,
+                    "expandWidth": true,
+                    "expandHeight": false
+                  },
+                  "fitHeight": "preferred",
+                  "layoutElement": {
+                    "ignore": false,
+                    "preferredWidth": -1,
+                    "preferredHeight": 64,
+                    "flexibleWidth": -1,
+                    "flexibleHeight": -1
+                  },
+                  "children": [
+                    {
+                      "id": "textNickname",
+                      "type": "text",
+                      "name": "TextNickname",
+                      "anchorMin": [ 0, 0.5 ],
+                      "anchorMax": [ 0, 0.5 ],
+                      "pivot": [ 0, 0.5 ],
+                      "size": [ 450, 50 ],
+                      "raycast": false,
+                      "text": "SUBJECT NICKNAME:",
+                      "align": "Left",
+                      "wrap": false,
+                      "overflow": "truncate",
+                      "textPadding": [ 10, 0, 0, 0 ],
+                      "layoutElement": {
+                        "ignore": false,
+                        "preferredWidth": 400,
+                        "preferredHeight": 50,
+                        "flexibleWidth": -1,
+                        "flexibleHeight": -1
+                      }
+                    },
+                    {
+                      "id": "inputCharNickname",
+                      "type": "input",
+                      "name": "Input fieldCharNickname",
+                      "anchorMin": [ 0, 0.5 ],
+                      "anchorMax": [ 0, 0.5 ],
+                      "pivot": [ 0, 0.5 ],
+                      "size": [ 360, 50 ],
+                      "sprite": "uiBlockNano",
+                      "align": "Left",
+                      "textPadding": [ 10, 10, 10, 10 ],
+                      "interactable": false,
+                      "onValueChanged": "OnInputChangedCharNickname",
+                      "onSubmit": "OnInputSubmitCharNickname",
+                      "placeholder": "Type Here...",
+                      "characterLimit": 256,
+                      "layoutElement": {
+                        "ignore": false,
+                        "preferredWidth": 360,
+                        "preferredHeight": 50,
+                        "flexibleWidth": -1,
+                        "flexibleHeight": -1
+                      },
+                      "tooltip": {
+                        "title": "Give a nickname",
+                        "desc": "Give a nickname to a particular SAW subject."
+                      },
+                      "expose": true
+                    }
+                  ]
+                },
+                {
+                  "id": "groupSpecies",
+                  "type": "group",
+                  "name": "GroupSpecies",
+                  "size": [ 600, 64 ],
+                  "raycast": false,
+                  "layout": {
+                    "type": "horizontal",
+                    "padding": [ 10, 10, 5, 5 ],
+                    "spacing": 0,
+                    "cellSize": [ 100, 100 ],
+                    "gridSpacing": [ 0, 0 ],
+                    "columns": 0,
+                    "childAlign": "Left",
+                    "controlWidth": false,
+                    "controlHeight": false,
+                    "expandWidth": true,
+                    "expandHeight": false
+                  },
+                  "fitHeight": "preferred",
+                  "layoutElement": {
+                    "ignore": false,
+                    "preferredWidth": -1,
+                    "preferredHeight": 64,
+                    "flexibleWidth": -1,
+                    "flexibleHeight": -1
+                  },
+                  "children": [
+                    {
+                      "id": "text4",
+                      "type": "text",
+                      "size": [ 450, 50 ],
+                      "raycast": false,
+                      "text": "SUBJECT SPECIES:",
+                      "align": "Left",
+                      "wrap": false,
+                      "overflow": "truncate",
+                      "textPadding": [ 10, 0, 0, 0 ],
+                      "layoutElement": {
+                        "ignore": false,
+                        "preferredWidth": 300,
+                        "preferredHeight": -1,
+                        "flexibleWidth": -1,
+                        "flexibleHeight": -1
+                      }
+                    },
+                    {
+                      "id": "textCharSpecies",
+                      "type": "text",
+                      "name": "TextCharSpecies",
+                      "anchorMin": [ 0, 0.5 ],
+                      "anchorMax": [ 0, 0.5 ],
+                      "pivot": [ 0, 0.5 ],
+                      "size": [ 360, 50 ],
+                      "raycast": false,
+                      "align": "Left",
+                      "wrap": false,
+                      "overflow": "truncate",
+                      "textPadding": [ 10, 0, 0, 0 ],
+                      "expose": true
+                    }
+                  ]
+                },
+                {
+                  "id": "groupAge",
+                  "type": "group",
+                  "size": [ 600, 64 ],
+                  "raycast": false,
+                  "layout": {
+                    "type": "horizontal",
+                    "padding": [ 10, 10, 5, 5 ],
+                    "spacing": 0,
+                    "cellSize": [ 100, 100 ],
+                    "gridSpacing": [ 0, 0 ],
+                    "columns": 0,
+                    "childAlign": "Left",
+                    "controlWidth": false,
+                    "controlHeight": false,
+                    "expandWidth": true,
+                    "expandHeight": false
+                  },
+                  "fitHeight": "preferred",
+                  "layoutElement": {
+                    "ignore": false,
+                    "preferredWidth": -1,
+                    "preferredHeight": 64,
+                    "flexibleWidth": -1,
+                    "flexibleHeight": -1
+                  },
+                  "children": [
+                    {
+                      "id": "text3",
+                      "type": "text",
+                      "anchorMin": [ 0, 0.5 ],
+                      "anchorMax": [ 0, 0.5 ],
+                      "pivot": [ 0, 0.5 ],
+                      "size": [ 450, 50 ],
+                      "raycast": false,
+                      "text": "SUBJECT AGE:",
+                      "align": "Left",
+                      "wrap": false,
+                      "overflow": "truncate",
+                      "textPadding": [ 10, 0, 0, 0 ],
+                      "layoutElement": {
+                        "ignore": false,
+                        "preferredWidth": 300,
+                        "preferredHeight": -1,
+                        "flexibleWidth": -1,
+                        "flexibleHeight": -1
+                      }
+                    },
+                    {
+                      "id": "textCharAge",
+                      "type": "text",
+                      "name": "TextCharAge",
+                      "anchorMin": [ 0, 0.5 ],
+                      "anchorMax": [ 0, 0.5 ],
+                      "pivot": [ 0, 0.5 ],
+                      "size": [ 360, 50 ],
+                      "raycast": false,
+                      "align": "Left",
+                      "wrap": false,
+                      "overflow": "truncate",
+                      "textPadding": [ 10, 0, 0, 0 ],
+                      "expose": true
+                    }
+                  ]
+                },
+                {
+                  "id": "groupHeight",
+                  "type": "group",
+                  "size": [ 600, 64 ],
+                  "raycast": false,
+                  "layout": {
+                    "type": "horizontal",
+                    "padding": [ 10, 10, 5, 5 ],
+                    "spacing": 0,
+                    "cellSize": [ 100, 100 ],
+                    "gridSpacing": [ 0, 0 ],
+                    "columns": 0,
+                    "childAlign": "Left",
+                    "controlWidth": false,
+                    "controlHeight": false,
+                    "expandWidth": true,
+                    "expandHeight": false
+                  },
+                  "fitHeight": "preferred",
+                  "layoutElement": {
+                    "ignore": false,
+                    "preferredWidth": -1,
+                    "preferredHeight": 64,
+                    "flexibleWidth": -1,
+                    "flexibleHeight": -1
+                  },
+                  "children": [
+                    {
+                      "id": "textHeight",
+                      "type": "text",
+                      "anchorMin": [ 0, 0.5 ],
+                      "anchorMax": [ 0, 0.5 ],
+                      "pivot": [ 0, 0.5 ],
+                      "size": [ 450, 50 ],
+                      "raycast": false,
+                      "text": "SUBJECT HEIGHT:",
+                      "align": "Left",
+                      "wrap": false,
+                      "overflow": "truncate",
+                      "textPadding": [ 10, 0, 0, 0 ],
+                      "layoutElement": {
+                        "ignore": false,
+                        "preferredWidth": 300,
+                        "preferredHeight": -1,
+                        "flexibleWidth": -1,
+                        "flexibleHeight": -1
+                      }
+                    },
+                    {
+                      "id": "textCharHeight",
+                      "type": "text",
+                      "name": "TextCharHeight",
+                      "anchorMin": [ 0, 0.5 ],
+                      "anchorMax": [ 0, 0.5 ],
+                      "pivot": [ 0, 0.5 ],
+                      "size": [ 360, 50 ],
+                      "raycast": false,
+                      "align": "Left",
+                      "wrap": false,
+                      "overflow": "truncate",
+                      "textPadding": [ 10, 0, 0, 0 ],
+                      "expose": true
+                    }
+                  ]
+                },
+                {
+                  "id": "groupWeight",
+                  "type": "group",
+                  "size": [ 600, 64 ],
+                  "raycast": false,
+                  "layout": {
+                    "type": "horizontal",
+                    "padding": [ 10, 10, 5, 5 ],
+                    "spacing": 0,
+                    "cellSize": [ 100, 100 ],
+                    "gridSpacing": [ 0, 0 ],
+                    "columns": 0,
+                    "childAlign": "Left",
+                    "controlWidth": false,
+                    "controlHeight": false,
+                    "expandWidth": true,
+                    "expandHeight": false
+                  },
+                  "fitHeight": "preferred",
+                  "layoutElement": {
+                    "ignore": false,
+                    "preferredWidth": -1,
+                    "preferredHeight": 64,
+                    "flexibleWidth": -1,
+                    "flexibleHeight": -1
+                  },
+                  "children": [
+                    {
+                      "id": "textWeight",
+                      "type": "text",
+                      "anchorMin": [ 0, 0.5 ],
+                      "anchorMax": [ 0, 0.5 ],
+                      "pivot": [ 0, 0.5 ],
+                      "size": [ 450, 50 ],
+                      "raycast": false,
+                      "text": "SUBJECT WEIGHT:",
+                      "align": "Left",
+                      "wrap": false,
+                      "overflow": "truncate",
+                      "textPadding": [ 10, 0, 0, 0 ],
+                      "layoutElement": {
+                        "ignore": false,
+                        "preferredWidth": 300,
+                        "preferredHeight": -1,
+                        "flexibleWidth": -1,
+                        "flexibleHeight": -1
+                      }
+                    },
+                    {
+                      "id": "textCharWeight",
+                      "type": "text",
+                      "name": "TextCharWeight",
+                      "anchorMin": [ 0, 0.5 ],
+                      "anchorMax": [ 0, 0.5 ],
+                      "pivot": [ 0, 0.5 ],
+                      "size": [ 360, 50 ],
+                      "raycast": false,
+                      "align": "Left",
+                      "wrap": false,
+                      "overflow": "truncate",
+                      "textPadding": [ 10, 0, 0, 0 ],
+                      "expose": true
+                    }
+                  ]
+                },
+                {
+                  "id": "groupStats",
+                  "type": "group",
+                  "size": [ 600, 64 ],
+                  "raycast": false,
+                  "layout": {
+                    "type": "horizontal",
+                    "padding": [ 10, 10, 5, 5 ],
+                    "spacing": 0,
+                    "cellSize": [ 100, 100 ],
+                    "gridSpacing": [ 0, 0 ],
+                    "columns": 0,
+                    "childAlign": "Left",
+                    "controlWidth": false,
+                    "controlHeight": false,
+                    "expandWidth": true,
+                    "expandHeight": false
+                  },
+                  "fitHeight": "preferred",
+                  "layoutElement": {
+                    "ignore": false,
+                    "preferredWidth": -1,
+                    "preferredHeight": 64,
+                    "flexibleWidth": -1,
+                    "flexibleHeight": -1
+                  },
+                  "children": [
+                    {
+                      "id": "textStats",
+                      "type": "text",
+                      "anchorMin": [ 0, 0.5 ],
+                      "anchorMax": [ 0, 0.5 ],
+                      "pivot": [ 0, 0.5 ],
+                      "size": [ 450, 50 ],
+                      "raycast": false,
+                      "text": "SUBJECT SKILLS:",
+                      "align": "Left",
+                      "wrap": false,
+                      "overflow": "truncate",
+                      "textPadding": [ 10, 0, 0, 0 ],
+                      "layoutElement": {
+                        "ignore": false,
+                        "preferredWidth": 300,
+                        "preferredHeight": -1,
+                        "flexibleWidth": -1,
+                        "flexibleHeight": -1
+                      }
+                    },
+                    {
+                      "id": "textCharStats",
+                      "type": "text",
+                      "name": "TextCharStats",
+                      "anchorMin": [ 0, 0.5 ],
+                      "anchorMax": [ 0, 0.5 ],
+                      "pivot": [ 0, 0.5 ],
+                      "size": [ 360, 50 ],
+                      "raycast": false,
+                      "align": "Left",
+                      "wrap": false,
+                      "overflow": "truncate",
+                      "textPadding": [ 10, 0, 0, 0 ],
+                      "expose": true
+                    }
+                  ]
+                },
+                {
+                  "id": "group3",
+                  "type": "group",
+                  "size": [ 600, 64 ],
+                  "raycast": false,
+                  "layout": {
+                    "type": "horizontal",
+                    "padding": [ 10, 10, 5, 5 ],
+                    "spacing": 0,
+                    "cellSize": [ 100, 100 ],
+                    "gridSpacing": [ 0, 0 ],
+                    "columns": 0,
+                    "childAlign": "Left",
+                    "controlWidth": false,
+                    "controlHeight": false,
+                    "expandWidth": true,
+                    "expandHeight": false
+                  },
+                  "fitHeight": "preferred",
+                  "layoutElement": {
+                    "ignore": false,
+                    "preferredWidth": -1,
+                    "preferredHeight": 64,
+                    "flexibleWidth": -1,
+                    "flexibleHeight": -1
+                  },
+                  "children": [
+                    {
+                      "id": "text6",
+                      "type": "text",
+                      "size": [ 450, 50 ],
+                      "raycast": false,
+                      "text": "PHYSICAL STATUS:",
+                      "align": "Left",
+                      "wrap": false,
+                      "overflow": "truncate",
+                      "textPadding": [ 10, 0, 0, 0 ]
+                    },
+                    {
+                      "id": "textCharPhysicalStatus",
+                      "type": "text",
+                      "name": "TextCharPhysicalStatus",
+                      "anchorMin": [ 0, 0.5 ],
+                      "anchorMax": [ 0, 0.5 ],
+                      "pivot": [ 0, 0.5 ],
+                      "size": [ 360, 50 ],
+                      "raycast": false,
+                      "align": "Left",
+                      "wrap": false,
+                      "overflow": "truncate",
+                      "textPadding": [ 10, 0, 0, 0 ],
+                      "expose": true
+                    }
+                  ]
+                },
+                {
+                  "id": "groupChipStatus",
+                  "type": "group",
+                  "size": [ 600, 64 ],
+                  "raycast": false,
+                  "layout": {
+                    "type": "horizontal",
+                    "padding": [ 10, 10, 5, 5 ],
+                    "spacing": 0,
+                    "cellSize": [ 100, 100 ],
+                    "gridSpacing": [ 0, 0 ],
+                    "columns": 0,
+                    "childAlign": "Left",
+                    "controlWidth": false,
+                    "controlHeight": false,
+                    "expandWidth": true,
+                    "expandHeight": false
+                  },
+                  "fitHeight": "preferred",
+                  "layoutElement": {
+                    "ignore": false,
+                    "preferredWidth": -1,
+                    "preferredHeight": 64,
+                    "flexibleWidth": -1,
+                    "flexibleHeight": -1
+                  },
+                  "children": [
+                    {
+                      "id": "textChipStatus",
+                      "type": "text",
+                      "size": [ 450, 50 ],
+                      "raycast": false,
+                      "text": "BRAIN CHIP STATUS:",
+                      "align": "Left",
+                      "wrap": false,
+                      "overflow": "truncate",
+                      "textPadding": [ 10, 0, 0, 0 ]
+                    },
+                    {
+                      "id": "textCharChip",
+                      "type": "text",
+                      "name": "TextCharChip",
+                      "anchorMin": [ 0, 0.5 ],
+                      "anchorMax": [ 0, 0.5 ],
+                      "pivot": [ 0, 0.5 ],
+                      "size": [ 360, 50 ],
+                      "raycast": false,
+                      "align": "Left",
+                      "wrap": false,
+                      "overflow": "truncate",
+                      "textPadding": [ 10, 0, 0, 0 ],
+                      "expose": true
+                    }
+                  ]
+                },
+                {
+                  "id": "group4",
+                  "type": "group",
+                  "size": [ 600, 64 ],
+                  "raycast": false,
+                  "layout": {
+                    "type": "horizontal",
+                    "padding": [ 10, 10, 5, 5 ],
+                    "spacing": 0,
+                    "cellSize": [ 100, 100 ],
+                    "gridSpacing": [ 0, 0 ],
+                    "columns": 0,
+                    "childAlign": "Left",
+                    "controlWidth": false,
+                    "controlHeight": false,
+                    "expandWidth": true,
+                    "expandHeight": false
+                  },
+                  "fitHeight": "preferred",
+                  "layoutElement": {
+                    "ignore": false,
+                    "preferredWidth": -1,
+                    "preferredHeight": 64,
+                    "flexibleWidth": -1,
+                    "flexibleHeight": -1
+                  },
+                  "children": [
+                    {
+                      "id": "text8",
+                      "type": "text",
+                      "anchorMin": [ 0, 0.5 ],
+                      "anchorMax": [ 0, 0.5 ],
+                      "pivot": [ 0, 0.5 ],
+                      "size": [ 450, 50 ],
+                      "raycast": false,
+                      "text": "LAST RECORDED MENTAL STATUS:",
+                      "align": "Left",
+                      "wrap": false,
+                      "overflow": "truncate",
+                      "textPadding": [ 10, 0, 0, 0 ]
+                    },
+                    {
+                      "id": "textCharMentalStatus",
+                      "type": "text",
+                      "name": "TextCharMentalStatus",
+                      "anchorMin": [ 0, 0.5 ],
+                      "anchorMax": [ 0, 0.5 ],
+                      "pivot": [ 0, 0.5 ],
+                      "size": [ 360, 50 ],
+                      "raycast": false,
+                      "align": "Left",
+                      "wrap": false,
+                      "textPadding": [ 10, 0, 0, 0 ],
+                      "expose": true
+                    }
+                  ]
+                },
+                {
+                  "id": "groupLKL",
+                  "type": "group",
+                  "size": [ 600, 64 ],
+                  "raycast": false,
+                  "layout": {
+                    "type": "horizontal",
+                    "padding": [ 10, 10, 5, 5 ],
+                    "spacing": 0,
+                    "cellSize": [ 100, 100 ],
+                    "gridSpacing": [ 0, 0 ],
+                    "columns": 0,
+                    "childAlign": "Left",
+                    "controlWidth": false,
+                    "controlHeight": false,
+                    "expandWidth": true,
+                    "expandHeight": false
+                  },
+                  "fitHeight": "preferred",
+                  "layoutElement": {
+                    "ignore": false,
+                    "preferredWidth": -1,
+                    "preferredHeight": 64,
+                    "flexibleWidth": -1,
+                    "flexibleHeight": -1
+                  },
+                  "children": [
+                    {
+                      "id": "text",
+                      "type": "text",
+                      "anchorMin": [ 0, 0.5 ],
+                      "anchorMax": [ 0, 0.5 ],
+                      "pivot": [ 0, 0.5 ],
+                      "size": [ 450, 50 ],
+                      "raycast": false,
+                      "text": "LAST KNOW LOCATION:",
+                      "align": "Left",
+                      "overflow": "truncate",
+                      "textPadding": [ 10, 0, 0, 0 ],
+                      "layoutElement": {
+                        "ignore": false,
+                        "preferredWidth": 300,
+                        "preferredHeight": -1,
+                        "flexibleWidth": -1,
+                        "flexibleHeight": -1
+                      }
+                    },
+                    {
+                      "id": "imageLastLoc",
+                      "type": "image",
+                      "name": "ImageLastLoc",
+                      "anchorMin": [ 0, 0.5 ],
+                      "anchorMax": [ 0, 0.5 ],
+                      "pivot": [ 0, 0.5 ],
+                      "size": [ 360, 50 ],
+                      "sprite": "whitesquare",
+                      "imageType": "simple",
+                      "layout": {
+                        "type": "horizontal",
+                        "padding": [ 5, 5, 5, 5 ],
+                        "spacing": 0,
+                        "cellSize": [ 100, 100 ],
+                        "gridSpacing": [ 0, 0 ],
+                        "columns": 0,
+                        "childAlign": "Center",
+                        "controlWidth": false,
+                        "controlHeight": false,
+                        "expandWidth": false,
+                        "expandHeight": false
+                      },
+                      "fitWidth": "preferred",
+                      "fitHeight": "preferred",
+                      "layoutElement": {
+                        "ignore": false,
+                        "preferredWidth": 450,
+                        "preferredHeight": 92,
+                        "flexibleWidth": -1,
+                        "flexibleHeight": -1
+                      },
+                      "expose": true,
+                      "children": [
+                        {
+                          "id": "textLastLocation",
+                          "type": "text",
+                          "name": "TextLastLocation",
+                          "anchorMin": [ 0, 1 ],
+                          "anchorMax": [ 0, 1 ],
+                          "size": [ 360, 50 ],
+                          "raycast": false,
+                          "text": "location string",
+                          "overflow": "overflow",
+                          "expose": true
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "group2",
+                  "type": "group",
+                  "size": [ 600, 64 ],
+                  "raycast": false,
+                  "layout": {
+                    "type": "horizontal",
+                    "padding": [ 10, 10, 5, 5 ],
+                    "spacing": 0,
+                    "cellSize": [ 100, 100 ],
+                    "gridSpacing": [ 0, 0 ],
+                    "columns": 0,
+                    "childAlign": "Left",
+                    "controlWidth": false,
+                    "controlHeight": false,
+                    "expandWidth": true,
+                    "expandHeight": false
+                  },
+                  "fitHeight": "preferred",
+                  "layoutElement": {
+                    "ignore": false,
+                    "preferredWidth": -1,
+                    "preferredHeight": 64,
+                    "flexibleWidth": -1,
+                    "flexibleHeight": -1
+                  },
+                  "children": [
+                    {
+                      "id": "text5",
+                      "type": "text",
+                      "anchorMin": [ 0, 0.5 ],
+                      "anchorMax": [ 0, 0.5 ],
+                      "pivot": [ 0, 0.5 ],
+                      "size": [ 450, 50 ],
+                      "raycast": false,
+                      "text": "MSN-CARGO STATUS:",
+                      "align": "Left",
+                      "wrap": false,
+                      "overflow": "truncate",
+                      "textPadding": [ 10, 0, 0, 0 ],
+                      "layoutElement": {
+                        "ignore": false,
+                        "preferredWidth": 300,
+                        "preferredHeight": -1,
+                        "flexibleWidth": -1,
+                        "flexibleHeight": -1
+                      }
+                    },
+                    {
+                      "id": "textMsnCargoStatus",
+                      "type": "text",
+                      "name": "TextMsnCargoStatus",
+                      "anchorMin": [ 0, 0.5 ],
+                      "anchorMax": [ 0, 0.5 ],
+                      "pivot": [ 0, 0.5 ],
+                      "size": [ 360, 50 ],
+                      "raycast": false,
+                      "align": "Left",
+                      "wrap": false,
+                      "overflow": "truncate",
+                      "textPadding": [ 10, 0, 0, 0 ],
+                      "expose": true
+                    }
+                  ]
+                },
+                {
+                  "id": "groupRepDate",
+                  "type": "group",
+                  "size": [ 600, 64 ],
+                  "raycast": false,
+                  "layout": {
+                    "type": "horizontal",
+                    "padding": [ 10, 10, 5, 5 ],
+                    "spacing": 0,
+                    "cellSize": [ 100, 100 ],
+                    "gridSpacing": [ 0, 0 ],
+                    "columns": 0,
+                    "childAlign": "Left",
+                    "controlWidth": false,
+                    "controlHeight": false,
+                    "expandWidth": true,
+                    "expandHeight": false
+                  },
+                  "fitHeight": "preferred",
+                  "layoutElement": {
+                    "ignore": false,
+                    "preferredWidth": -1,
+                    "preferredHeight": 64,
+                    "flexibleWidth": -1,
+                    "flexibleHeight": -1
+                  },
+                  "children": [
+                    {
+                      "id": "text2",
+                      "type": "text",
+                      "anchorMin": [ 0, 0.5 ],
+                      "anchorMax": [ 0, 0.5 ],
+                      "pivot": [ 0, 0.5 ],
+                      "size": [ 450, 50 ],
+                      "raycast": false,
+                      "text": "MSN-REPORT-ISSUE-DATE:",
+                      "align": "Left",
+                      "textPadding": [ 10, 0, 0, 0 ],
+                      "layoutElement": {
+                        "ignore": false,
+                        "preferredWidth": 300,
+                        "preferredHeight": -1,
+                        "flexibleWidth": -1,
+                        "flexibleHeight": -1
+                      }
+                    },
+                    {
+                      "id": "textCharReportDate",
+                      "type": "text",
+                      "name": "TextCharReportDate",
+                      "anchorMin": [ 0, 0.5 ],
+                      "anchorMax": [ 0, 0.5 ],
+                      "pivot": [ 0, 0.5 ],
+                      "size": [ 360, 50 ],
+                      "raycast": false,
+                      "align": "Left",
+                      "wrap": false,
+                      "overflow": "truncate",
+                      "textPadding": [ 10, 0, 0, 0 ],
+                      "expose": true
+                    }
+                  ]
+                },
+                {
+                  "id": "group5",
+                  "type": "group",
+                  "size": [ 600, 64 ],
+                  "raycast": false,
+                  "layout": {
+                    "type": "horizontal",
+                    "padding": [ 10, 10, 5, 5 ],
+                    "spacing": 0,
+                    "cellSize": [ 100, 100 ],
+                    "gridSpacing": [ 0, 0 ],
+                    "columns": 0,
+                    "childAlign": "Left",
+                    "controlWidth": false,
+                    "controlHeight": false,
+                    "expandWidth": true,
+                    "expandHeight": false
+                  },
+                  "fitHeight": "preferred",
+                  "layoutElement": {
+                    "ignore": false,
+                    "preferredWidth": -1,
+                    "preferredHeight": 64,
+                    "flexibleWidth": -1,
+                    "flexibleHeight": -1
+                  },
+                  "children": [
+                    {
+                      "id": "text10",
+                      "type": "text",
+                      "size": [ 450, 50 ],
+                      "raycast": false,
+                      "text": "MSN-TIME:",
+                      "align": "Left",
+                      "wrap": false,
+                      "overflow": "truncate",
+                      "textPadding": [ 10, 0, 0, 0 ]
+                    },
+                    {
+                      "id": "textCharMsnTime",
+                      "type": "text",
+                      "name": "TextCharMsnTime",
+                      "anchorMin": [ 0, 0.5 ],
+                      "anchorMax": [ 0, 0.5 ],
+                      "pivot": [ 0, 0.5 ],
+                      "size": [ 360, 50 ],
+                      "raycast": false,
+                      "align": "Left",
+                      "wrap": false,
+                      "overflow": "truncate",
+                      "textPadding": [ 10, 0, 0, 0 ],
+                      "expose": true
+                    }
+                  ]
+                },
+                {
+                  "id": "groupdepth",
+                  "type": "group",
+                  "size": [ 600, 64 ],
+                  "raycast": false,
+                  "layout": {
+                    "type": "horizontal",
+                    "padding": [ 10, 10, 5, 5 ],
+                    "spacing": 0,
+                    "cellSize": [ 100, 100 ],
+                    "gridSpacing": [ 0, 0 ],
+                    "columns": 0,
+                    "childAlign": "Left",
+                    "controlWidth": false,
+                    "controlHeight": false,
+                    "expandWidth": true,
+                    "expandHeight": false
+                  },
+                  "fitHeight": "preferred",
+                  "layoutElement": {
+                    "ignore": false,
+                    "preferredWidth": -1,
+                    "preferredHeight": 64,
+                    "flexibleWidth": -1,
+                    "flexibleHeight": -1
+                  },
+                  "children": [
+                    {
+                      "id": "textdepth",
+                      "type": "text",
+                      "size": [ 450, 50 ],
+                      "raycast": false,
+                      "text": "MSN-DEPTH:",
+                      "align": "Left",
+                      "wrap": false,
+                      "overflow": "truncate",
+                      "textPadding": [ 10, 0, 0, 0 ]
+                    },
+                    {
+                      "id": "textCharMsnDepth",
+                      "type": "text",
+                      "name": "TextCharMsnDepth",
+                      "anchorMin": [ 0, 0.5 ],
+                      "anchorMax": [ 0, 0.5 ],
+                      "pivot": [ 0, 0.5 ],
+                      "size": [ 360, 50 ],
+                      "raycast": false,
+                      "align": "Left",
+                      "wrap": false,
+                      "overflow": "truncate",
+                      "textPadding": [ 10, 0, 0, 0 ],
+                      "expose": true
+                    }
+                  ]
+                },
+                {
+                  "id": "group6",
+                  "type": "group",
+                  "size": [ 600, 64 ],
+                  "raycast": false,
+                  "layout": {
+                    "type": "horizontal",
+                    "padding": [ 10, 10, 5, 5 ],
+                    "spacing": 0,
+                    "cellSize": [ 100, 100 ],
+                    "gridSpacing": [ 0, 0 ],
+                    "columns": 0,
+                    "childAlign": "Left",
+                    "controlWidth": false,
+                    "controlHeight": false,
+                    "expandWidth": true,
+                    "expandHeight": false
+                  },
+                  "fitHeight": "preferred",
+                  "layoutElement": {
+                    "ignore": false,
+                    "preferredWidth": -1,
+                    "preferredHeight": 64,
+                    "flexibleWidth": -1,
+                    "flexibleHeight": -1
+                  },
+                  "children": [
+                    {
+                      "id": "text12",
+                      "type": "text",
+                      "anchorMin": [ 0, 0.5 ],
+                      "anchorMax": [ 0, 0.5 ],
+                      "pivot": [ 0, 0.5 ],
+                      "size": [ 450, 50 ],
+                      "raycast": false,
+                      "text": "MSN-CALORIES:",
+                      "align": "Left",
+                      "wrap": false,
+                      "overflow": "truncate",
+                      "textPadding": [ 10, 0, 0, 0 ]
+                    },
+                    {
+                      "id": "textCharCalories",
+                      "type": "text",
+                      "name": "TextCharCalories",
+                      "anchorMin": [ 0, 0.5 ],
+                      "anchorMax": [ 0, 0.5 ],
+                      "pivot": [ 0, 0.5 ],
+                      "size": [ 360, 50 ],
+                      "raycast": false,
+                      "align": "Left",
+                      "wrap": false,
+                      "overflow": "truncate",
+                      "textPadding": [ 10, 0, 0, 0 ],
+                      "expose": true
+                    }
+                  ]
+                },
+                {
+                  "id": "grpLastHealthChipReport",
+                  "type": "group",
+                  "name": "grpLastHealthChipReport",
+                  "size": [ 800, 300 ],
+                  "raycast": false,
+                  "layout": {
+                    "type": "vertical",
+                    "padding": [ 0, 0, 0, 0 ],
+                    "spacing": 0,
+                    "cellSize": [ 100, 100 ],
+                    "gridSpacing": [ 0, 0 ],
+                    "columns": 0,
+                    "childAlign": "TopLeft",
+                    "controlWidth": true,
+                    "controlHeight": true,
+                    "expandWidth": true,
+                    "expandHeight": true
+                  },
+                  "children": [
+                    {
+                      "id": "text7",
+                      "type": "text",
+                      "size": [ 300, 50 ],
+                      "raycast": false,
+                      "text": "LAST HEALTH HUD STATE:",
+                      "layoutElement": {
+                        "ignore": false,
+                        "preferredWidth": -1,
+                        "preferredHeight": 64,
+                        "flexibleWidth": -1,
+                        "flexibleHeight": -1
+                      }
+                    },
+                    {
+                      "id": "grpLastHealthHudIcons",
+                      "type": "group",
+                      "name": "GrpLastHealthHudIcons",
+                      "size": [ 450, 100 ],
+                      "raycast": false,
+                      "layout": {
+                        "type": "grid",
+                        "padding": [ 0, 0, 0, 0 ],
+                        "spacing": 0,
+                        "cellSize": [ 100, 100 ],
+                        "gridSpacing": [ 5, 5 ],
+                        "columns": 8,
+                        "childAlign": "TopLeft",
+                        "controlWidth": true,
+                        "controlHeight": false,
+                        "expandWidth": true,
+                        "expandHeight": false
+                      },
+                      "layoutElement": {
+                        "ignore": false,
+                        "preferredWidth": -1,
+                        "preferredHeight": 100,
+                        "flexibleWidth": -1,
+                        "flexibleHeight": 400
+                      },
+                      "expose": true
+                    }
+                  ]
+                }
+
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
