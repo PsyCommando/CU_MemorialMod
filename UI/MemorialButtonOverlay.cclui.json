@@ -1,0 +1,50 @@
+{
+  "version": 2,
+  "name": "MemorialButtonOverlay",
+  "target": "overlay",
+  "width": 1920,
+  "height": 1080,
+  "sortingOrder": 100,
+  "closeOnEscape": false,
+  "hand": "Grasp",
+  "handIdle": "",
+  "handClick": "",
+  "backdrop": "game",
+  "elements": [
+    {
+      "id": "panelMemorial",
+      "type": "panel",
+      "name": "PanelMemorial",
+      "anchorMin": [0, 0],
+      "anchorMax": [0, 0],
+      "pivot": [0, 0],
+      "size": [250, 100],
+      "opacity": 0.5,
+      "sprite": "uiBlock",
+      "layoutElement": {
+        "ignore": false,
+        "preferredWidth": 250,
+        "preferredHeight": 100,
+        "flexibleWidth": -1,
+        "flexibleHeight": -1
+      },
+      "expose": true,
+      "children": [
+        {
+          "id": "btnOpenMemorial",
+          "type": "button",
+          "name": "BtnOpenMemorial",
+          "size": [212.7, 48],
+          "sprite": "uiBlockNano",
+          "text": "Memorial",
+          "autoSize": true,
+          "wrap": false,
+          "overflow": "truncate",
+          "onClick": "OnButtonMemorialClicked",
+          "iconSize": [80, 80],
+          "expose": true
+        }
+      ]
+    }
+  ]
+}
