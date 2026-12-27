@@ -8,7 +8,9 @@ using UnityEngine.UI;
 
 namespace MemorialScreen
 {
-
+    /// <summary>
+    /// Helper class to spawn the memorial button main menu button when the main menu is displayed.
+    /// </summary>
     public sealed class MemorialButtonOverlay
     {
         private static System.Lazy<MemorialButtonOverlay> _instance = new(() => new MemorialButtonOverlay());

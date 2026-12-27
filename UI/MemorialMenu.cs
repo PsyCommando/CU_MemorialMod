@@ -19,7 +19,7 @@ using UnityEngine.SceneManagement;
 using UnityEngine.SocialPlatforms;
 using UnityEngine.TextCore.Text;
 using UnityEngine.UI;
-//using UnityEngine.UIElements;
+
 
 namespace MemorialScreen
 {
@@ -32,6 +32,7 @@ namespace MemorialScreen
         /// Internal Lazy object for the singleton instance.
         /// </summary>
         static private Lazy<MemorialMenu> _instance = new(() => new MemorialMenu());
+
         /// <summary>
         /// Public facing singleton instance of the menu.
         /// </summary>
@@ -42,11 +43,16 @@ namespace MemorialScreen
         public bool IsOpen => screen != null && screen.IsOpen;
 
         /// <summary>
-        /// Currently selected entry in the list view
+        /// Currently selected entry in the list view.
         /// </summary>
         private MemorialEntry SelectedEntry = null;
 
+        /// <summary>
+        /// Specimen ID of the selected memorial entry before the memorial file was last reloaded.
+        /// Used to prevent losing our current entry when changing something like the nickname of a character.
+        /// </summary>
         private string selectedCharIdBeforeReload = null;
+
         /// <summary>
         /// Dictionary storing all ended runs data by their saw subject IDs as key (example : "#12345").
         /// </summary>
@@ -71,10 +77,8 @@ namespace MemorialScreen
             if (IsOpen) 
                 return;
 
-            Debug.Log("BeforeOpening");
             string embededUI = CUCoreUI.LoadEmbedded("UI/MemorialMenu.cclui.json");
             screen = CUCoreUI.Open(embededUI, this);
-            Debug.Log("AfterOpening");
 
             //Initially show an empty list and an empty character info screen
             PanelCharInfo.enabled = false;
@@ -83,6 +87,7 @@ namespace MemorialScreen
             MenuParallax.instance.enabled = false;
             MemorialButtonOverlay.Instance.Close();
         }
+
         public void Close()
         {
             ClearReport();
@@ -96,20 +101,25 @@ namespace MemorialScreen
             MemorialButtonOverlay.Instance.Open();
         }
 
+        /// <summary>
+        /// Reload the memorial data from file, save the currently selected entry to restore it after.
+        /// </summary>
         private void UpdateMemorialFromSaved()
         {
-            //Clean up
+            //Keep the current ID saved
             if (SelectedEntry != null)
                 selectedCharIdBeforeReload = SelectedEntry.subjectId.ToString();
             else
                 selectedCharIdBeforeReload = null;
+
+            //Clean up, and hide the info panel
             SelectedEntry = null;
             ClearReport();
             screen.ClearSpawned(ListTemplateName);
             MemorialEntries.Clear();
             PanelCharInfo.enabled = false;
 
-            //Load obituaries data
+            //Actually load the file
             try
             {
                 if (!MemorialUtilities.HasMemorialData())
@@ -128,6 +138,9 @@ namespace MemorialScreen
                 SelectChar(selectedCharIdBeforeReload);
         }
 
+        /// <summary>
+        /// Loads the memorial data file into the list view and into the dictionary.
+        /// </summary>
         private void LoadMemorialData()
         {
             MemorialUtilities.LoadMemorialData(out MemorialEntries);

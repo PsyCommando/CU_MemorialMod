@@ -6,6 +6,9 @@ using System.Threading.Tasks;
 
 namespace MemorialScreen
 {
+    /// <summary>
+    /// Helper to store limb state data when saving memorial data.
+    /// </summary>
     public class LimbSaveState
     {
         public string fullname;

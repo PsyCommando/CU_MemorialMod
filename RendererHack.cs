@@ -41,7 +41,6 @@ namespace MemorialScreen
         }
 
 
-
         public static void DisableAllFullscreenFeatureShaders()
         {
             Renderer2DData myRendererData = RendererHack.GetCurrentRenderer2DData();
