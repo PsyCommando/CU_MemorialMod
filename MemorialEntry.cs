@@ -9,6 +9,9 @@ namespace MemorialScreen
 {
     public class MemorialEntry
     {
+        /// <summary>
+        /// The possible values of the round end type as used in the game's endsequence proc.
+        /// </summary>
         public enum eRunEndType 
         {
             Deceased = 0,
@@ -16,6 +19,10 @@ namespace MemorialScreen
             Escape = 2,
             Merc = 3,
         };
+
+        /// <summary>
+        /// The available moodranges used to pict the mood flavor text in the text localization file.
+        /// </summary>
         public enum eMoodRanges
         {
             Suicidal = -10,

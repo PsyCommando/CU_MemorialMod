@@ -36,7 +36,12 @@ namespace MemorialScreen
         static private readonly string LocaleHopeful = "moodrangeyethopeful";
         static private readonly int TotalNumberLayers = 12;
         
-
+        /// <summary>
+        /// Returns the "mental status" flavor text from the end of run report, depending on the type of run
+        /// the provided entry had.
+        /// </summary>
+        /// <param name="entry"></param>
+        /// <returns></returns>
         private string GetMoodRangeText(MemorialEntry entry)
         {
             string moodText = string.Empty;
@@ -95,11 +100,20 @@ namespace MemorialScreen
             return $"[{GetSawIDFromSpeciesName(name)}] \"{char.ToUpper(name[0])}{name.Substring(1)}\"";
         }
 
+        /// <summary>
+        /// Returns true if the memorial.json file exists already. Mainly used to chose to append or make a new file.
+        /// </summary>
+        /// <returns></returns>
         public static bool HasMemorialData()
         {
             return File.Exists(MemorialFilePath);
         }
 
+        /// <summary>
+        /// Loads to a dictionary all the memorial data from the memorial.json file.
+        /// </summary>
+        /// <param name="data"></param>
+        /// <returns></returns>
         public static Dictionary<string, MemorialEntry> LoadMemorialData(out Dictionary<string, MemorialEntry> data)
         {
             data = new Dictionary<string, MemorialEntry>();
@@ -125,7 +139,7 @@ namespace MemorialScreen
                         }
                         catch(Exception ex)
                         {
-                            Debug.Log("Skipping bad memorial entry in json file." + ex);
+                            Debug.Log($"Skipping bad memorial entry in json file, entry number {entryCounter}!." + ex);
                             ConsoleScript.instance.LogToConsole($"Skipping bad memorial json entry in \"{MemorialFilePath}\", entry number {entryCounter}!");
                         }
                         ++entryCounter;
@@ -142,6 +156,10 @@ namespace MemorialScreen
             return data;
         }
 
+        /// <summary>
+        /// Writes a dictionnary of memorial entries to the memorial json file.
+        /// </summary>
+        /// <param name="data"></param>
         public static void SaveMemorialData(Dictionary<string, MemorialEntry> data)
         {
             JsonSerializer myTokenSerializer = new JsonSerializer();
@@ -172,6 +190,10 @@ namespace MemorialScreen
             }
         }
 
+        /// <summary>
+        /// Takes a picture of the player sprite during the main game, named after the id of the character, and output it to the memorial screenshot folder.
+        /// </summary>
+        /// <param name="myCharacter"></param>
         public static void GenerateCharacterPic(Body myCharacter)
         {
             Assert.IsNotNull(myCharacter);
@@ -300,11 +322,22 @@ namespace MemorialScreen
 
         }
 
+        /// <summary>
+        /// Returns true if there is a memorial screenshot matching the character id
+        /// </summary>
+        /// <param name="charID"></param>
+        /// <returns></returns>
         public static bool HasCharacterScreenshot(int charID)
         {
             return File.Exists(Path.Combine(MemorialScreenshotsPath, $"{charID}.png"));
         }
 
+        /// <summary>
+        /// Load into a sprite the memorial screenshot matching the character id
+        /// </summary>
+        /// <param name="charID"></param>
+        /// <returns></returns>
+        /// <exception cref="Exception"></exception>
         public static Sprite GetCharacterPic(int charID)
         {
             if (HasCharacterScreenshot(charID))
@@ -322,6 +355,27 @@ namespace MemorialScreen
             }
             return null;
             //return CUCoreLib.Helpers.AssetLoader.LoadSpriteFromFile(Path.Combine(MemorialScreenshotsPath, $"{charID}.png"));
+        }
+
+        /// <summary>
+        /// Delete the screenshot for the specified character if there are any.
+        /// </summary>
+        /// <param name="charID"></param>
+        public static void DeleteCharScreenshot(int charID)
+        {
+            if (!HasCharacterScreenshot(charID))
+                return;
+            ConsoleScript.instance.LogToConsole($"Deleting character #{charID}'s memorial picture from {MemorialScreenshotsPath}.");
+            Debug.Log($"Deleting character #{charID}'s memorial picture from {MemorialScreenshotsPath}.");
+            try
+            {
+                File.Delete(Path.Combine(MemorialScreenshotsPath, $"{charID}.png"));
+            }
+            catch(Exception ex)
+            {
+                Debug.LogException(ex);
+                ConsoleScript.instance.LogToConsole($"Couldn't delete memorial picture. {ex.ToString()}");
+            }
         }
 
         /// <summary>

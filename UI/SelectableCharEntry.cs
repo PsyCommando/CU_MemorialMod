@@ -40,7 +40,12 @@ namespace MemorialScreen.UI
             colors = myblock;
         }
 
-
+        /// <summary>
+        /// Initialize this entry with the owning menu, character id and the actual memorial entry.
+        /// </summary>
+        /// <param name="owner"></param>
+        /// <param name="cId"></param>
+        /// <param name="cEntry"></param>
         public void SetCharEntry(MemorialMenu owner, string cId, MemorialEntry cEntry)
         {
             myMenu = owner;

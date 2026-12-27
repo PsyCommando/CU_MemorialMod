@@ -8,6 +8,8 @@ The screenshots are written to a folder `*user_appdata*/LocalLow/Orsoniks/Casual
 
 The in-game menu then loads these files and displays them and the data they contain. It also allows nicknaming character entries in the menu.
 
+In the 1.1.0 version a new tab was added to the settings menu to with two sliders to move the button on the main menu around to try to avoid blocking UI from other mods.
+
 ## Mod Requirements
 - The full Casualties Unknow game
 - BepInEx installed via mod manager or otherwise.

@@ -1,0 +1,78 @@
+{
+  "version": 2,
+  "name": "QuestionDialog",
+  "target": "overlay",
+  "width": 1920,
+  "height": 1080,
+  "sortingOrder": 100,
+  "closeOnEscape": false,
+  "hand": "Grasp",
+  "handIdle": "",
+  "handClick": "",
+  "backdrop": "game",
+  "elements": [
+    {
+      "id": "dialogConfirm",
+      "type": "panel",
+      "name": "DialogConfirm",
+      "size": [ 841.4, 460.7 ],
+      "sprite": "uiBlock",
+      "expose": true,
+      "children": [
+        {
+          "id": "dialogText",
+          "type": "text",
+          "name": "DialogText",
+          "anchorMin": [ 0, 0 ],
+          "anchorMax": [ 1, 1 ],
+          "pos": [ 0, 34 ],
+          "size": [ -129.6, -154.7 ],
+          "raycast": false,
+          "text": "<size=150%>Before you go...\n\n<size=100%>This cannot be undone.\nAre you sure you want to continue?",
+          "expose": true
+        },
+        {
+          "id": "buttonConfirm",
+          "type": "button",
+          "name": "ButtonConfirm",
+          "pos": [ -188.1, -159.7 ],
+          "size": [ 335.6, 53.8 ],
+          "sprite": "uiBlockNano",
+          "color": "#00FF25FF",
+          "text": "Do it",
+          "textColor": "#00FF25FF",
+          "autoSize": true,
+          "tint": {
+            "normal": "#FFFFFFFF",
+            "highlighted": "#BEBEBEFF",
+            "pressed": "#7D7D7DFF",
+            "disabled": "#C8C8C880"
+          },
+          "onClick": "OnConfirm",
+          "expose": true
+        },
+        {
+          "id": "buttonCancel",
+          "type": "button",
+          "name": "ButtonCancel",
+          "pos": [ 188.1, -159.7 ],
+          "size": [ 335.6, 53.8 ],
+          "sprite": "uiBlockNano",
+          "color": "#7B7B7BFF",
+          "text": "Never mind",
+          "textColor": "#787878FF",
+          "autoSize": true,
+          "tint": {
+            "normal": "#FFFFFFFF",
+            "highlighted": "#BEBEBEFF",
+            "pressed": "#7D7D7DFF",
+            "disabled": "#C8C8C880"
+          },
+          "onClick": "OnCancel",
+          "action": "close",
+          "expose": true
+        }
+      ]
+    }
+  ]
+}

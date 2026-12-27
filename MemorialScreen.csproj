@@ -72,8 +72,10 @@
 
   <ItemGroup>
     <None Remove="$(EmbeddableMediaGlobs)" />
+    <None Remove="locales\EN-com.psy_commando.memorialscreen.json" />
     <Content Remove="$(EmbeddableMediaGlobs)" />
     <EmbeddedResource Include="$(EmbeddableMediaGlobs)" />
+    <EmbeddedResource Include="locales\EN-com.psy_commando.memorialscreen.json" />
 	<EmbeddedResource Include="UI\\**\\*.json" />
   </ItemGroup>
 

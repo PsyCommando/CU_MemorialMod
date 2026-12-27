@@ -78,16 +78,9 @@ namespace MemorialScreen
             }
         }
 
-        //[HarmonyPatch(typeof(PreRunScript), "Start")]
-        //internal static class PreRunScriptPatch
-        //{
-        //    [HarmonyPostfix]
-        //    private static void HookMainMenuStart(PreRunScript __instance)
-        //    {
-
-        //    }
-        //}
-
+        /// <summary>
+        /// Hook to install the memorial main menu button. 
+        /// </summary>
         [HarmonyPatch(typeof(MenuParallax), nameof(MenuParallax.Start))]
         internal static class MenuParallaxPatch
         {
