@@ -241,6 +241,28 @@
                     "flexibleHeight": -1
                   },
                   "expose": true
+                },
+                {
+                  "id": "buttonDeleteMemorialEntry",
+                  "type": "button",
+                  "name": "ButtonDeleteMemorialEntry",
+                  "anchorMin": [ 0, 0.5 ],
+                  "anchorMax": [ 0, 0.5 ],
+                  "pivot": [ 0, 0.5 ],
+                  "size": [ 100, 64 ],
+                  "sprite": "uiBlockNano",
+                  "text": "Delete Selected",
+                  "autoSize": true,
+                  "overflow": "truncate",
+                  "onClick": "OnButtonDeleteClicked",
+                  "layoutElement": {
+                    "ignore": false,
+                    "preferredWidth": 100,
+                    "preferredHeight": 64,
+                    "flexibleWidth": -1,
+                    "flexibleHeight": -1
+                  },
+                  "expose": true
                 }
               ]
             }

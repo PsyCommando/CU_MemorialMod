@@ -358,6 +358,27 @@ namespace MemorialScreen
         }
 
         /// <summary>
+        /// Delete the screenshot for the specified character if there are any.
+        /// </summary>
+        /// <param name="charID"></param>
+        public static void DeleteCharScreenshot(int charID)
+        {
+            if (!HasCharacterScreenshot(charID))
+                return;
+            ConsoleScript.instance.LogToConsole($"Deleting character #{charID}'s memorial picture from {MemorialScreenshotsPath}.");
+            Debug.Log($"Deleting character #{charID}'s memorial picture from {MemorialScreenshotsPath}.");
+            try
+            {
+                File.Delete(Path.Combine(MemorialScreenshotsPath, $"{charID}.png"));
+            }
+            catch(Exception ex)
+            {
+                Debug.LogException(ex);
+                ConsoleScript.instance.LogToConsole($"Couldn't delete memorial picture. {ex.ToString()}");
+            }
+        }
+
+        /// <summary>
         /// Appends the given memorial data to the memorial data file. Creates the file if it doesn't exist.
         /// </summary>
         /// <param name="toAppend">The memorial entry to be appened to the file.</param>

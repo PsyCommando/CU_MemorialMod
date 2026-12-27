@@ -6,7 +6,7 @@ using CUCoreLib.Saving;
 using MemorialScreen.UI;
 using Newtonsoft.Json;
 using Newtonsoft.Json.Linq;
-using System;
+using System.Collections;
 using System.Collections.Generic;
 using System.IO;
 using TMPro;
@@ -31,7 +31,7 @@ namespace MemorialScreen
         /// <summary>
         /// Internal Lazy object for the singleton instance.
         /// </summary>
-        static private Lazy<MemorialMenu> _instance = new(() => new MemorialMenu());
+        static private System.Lazy<MemorialMenu> _instance = new(() => new MemorialMenu());
 
         /// <summary>
         /// Public facing singleton instance of the menu.
@@ -126,7 +126,7 @@ namespace MemorialScreen
                     return;
                 LoadMemorialData();
             }
-            catch (Exception ex)
+            catch (System.Exception ex)
             {
                 Debug.Log("Error while parsing memorial data. " + ex);
                 return;
@@ -136,6 +136,27 @@ namespace MemorialScreen
             //Try to re-select the previously selected character
             if(selectedCharIdBeforeReload != null && MemorialEntries.ContainsKey(selectedCharIdBeforeReload))
                 SelectChar(selectedCharIdBeforeReload);
+        }
+
+        /// <summary>
+        /// Delete the specified character ID from the memorial data.
+        /// </summary>
+        /// <param name="charID"></param>
+        /// <exception cref="Exception"></exception>
+        private void DeleteMemorialEntry(int charID)
+        {
+            if (SelectedEntry.subjectId == charID)
+                SelectedEntry = null; //Make sure we don't try to access a dead ref after reloading
+
+            ConsoleScript.instance.LogToConsole($"Deleting character #{charID}'s memorial entry and screenshot!");
+            Debug.Log($"Deleting character #{charID}'s memorial entry and screenshot!");
+            if (!MemorialEntries.Remove(charID.ToString()))
+                throw new System.Exception($"Character ID {charID} not found!");
+
+            MemorialUtilities.DeleteCharScreenshot(charID);
+
+            SaveMemorialData();
+            UpdateMemorialFromSaved();
         }
 
         /// <summary>
@@ -169,6 +190,7 @@ namespace MemorialScreen
         private ScrollRect ListMemorialChars => screen.Get<ScrollRect>("listMemorialChars");
         private RectTransform GrpButtons => screen.Get<RectTransform>("grpButtons");
         private Button ButtonCloseMemorial => screen.Get<Button>("buttonCloseMemorial");
+        private Button ButtonDeleteMemorialEntry => screen.Get<Button>("buttonDeleteMemorialEntry");
         private Image PanelCharInfo => screen.Get<Image>("panelCharInfo");
         private TextMeshProUGUI TextCharName => screen.Get<TextMeshProUGUI>("textCharName");
         private ScrollRect ScrollCharInfo => screen.Get<ScrollRect>("scrollCharInfo");
@@ -303,7 +325,7 @@ namespace MemorialScreen
                 float hue = 0.0f;
                 float sat = 0.0f;
                 float val = 90.0f;
-                float moodMult = (((float)Math.Abs((int)entry.subjectLastMoodIndex)) / 10.0f);
+                float moodMult = (((float)System.Math.Abs((int)entry.subjectLastMoodIndex)) / 10.0f);
                 if ((int)entry.subjectLastMoodIndex < 0)
                 {
                     
@@ -402,9 +424,27 @@ namespace MemorialScreen
             Close();
         }
 
+        private void OnButtonDeleteClicked()
+        {
+            if (SelectedEntry == null)
+                return;
+
+            CUCoreLib.Helpers.CUCoreUtils.StartCoroutine(
+                QuestionDialog.DisplayQuestionDialog(
+                    $"Really delete forever #{SelectedEntry.subjectId}-{SelectedEntry.subjectNickname}?", 
+                    MemorialMainPanel.gameObject.transform.parent.gameObject,
+                    () => { DeleteMemorialEntry(SelectedEntry.subjectId); },
+                    () => { }
+                    ));
+
+            ConsoleScript.instance.LogToConsole("Dialog dialog display complete!");
+            Debug.Log("Dialog dialog display complete!");
+        }
+
         // inputCharNickname
         private void OnInputChangedCharNickname(string text)
         {
+            //TODO: Is this needed?
         }
 
         // inputCharNickname
