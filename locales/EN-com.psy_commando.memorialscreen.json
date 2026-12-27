@@ -1,0 +1,17 @@
+{
+  "item": {},
+  "building": {},
+  "moodle": {},
+  "other": {
+    "com.psy_commando.memorialscreen.settings.misc": "Memorial Menu",
+    "com.psy_commando.memorialscreen.mainmenubtnxpos": "Button X Position",
+    "com.psy_commando.memorialscreen.mainmenubtnxposdsc": "The X position on the screen of the memorial menu button.",
+    "com.psy_commando.memorialscreen.mainmenubtnypos": "Menu Y Position",
+    "com.psy_commando.memorialscreen.mainmenubtnyposdsc": "The Y position on the screen of the memorial menu button."
+  },
+  "log": {},
+  "command": {},
+  "option": {},
+  "liquid": {},
+  "title": {}
+}
